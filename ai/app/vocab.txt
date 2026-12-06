@@ -1,0 +1,295 @@
+# One label per line. Each becomes the prompt "a photo of <label>". Edit freely; delete the cached vocab-*.npy after changes.
+# people
+portrait
+selfie
+group of people
+crowd
+baby
+child
+family
+couple
+wedding
+bride and groom
+party
+birthday party
+graduation
+dancing
+people eating
+people walking
+a man
+a woman
+athlete
+musician
+# animals
+dog
+puppy
+cat
+kitten
+bird
+horse
+cow
+sheep
+deer
+rabbit
+fish
+shark
+turtle
+lion
+elephant
+monkey
+bear
+fox
+duck
+owl
+parrot
+butterfly
+bee
+insect
+spider
+snake
+frog
+wildlife
+pet
+zoo animals
+# nature and scenery
+beach
+ocean
+sea waves
+lake
+river
+waterfall
+mountain
+mountain peak
+valley
+forest
+trees
+autumn leaves
+flowers
+sunflower
+rose
+garden
+meadow
+field
+farm
+desert
+canyon
+cave
+glacier
+snow
+snowy mountains
+winter landscape
+sunset
+sunrise
+night sky
+stars
+milky way
+moon
+clouds
+blue sky
+fog
+rain
+storm
+rainbow
+lightning
+aerial view
+island
+cliff
+coast
+countryside
+volcano
+# places
+city skyline
+street
+alley
+market
+skyscraper
+bridge
+tower
+church
+cathedral
+mosque
+temple
+castle
+palace
+ruins
+monument
+statue
+museum
+library
+school
+hospital
+stadium
+airport
+train station
+harbor
+lighthouse
+park
+playground
+swimming pool
+campsite
+road trip
+highway
+village
+old town
+architecture
+house
+apartment
+garden shed
+# interiors
+living room
+bedroom
+kitchen
+bathroom
+office
+restaurant
+cafe
+bar
+hotel room
+shop
+supermarket
+gym
+classroom
+stage
+church interior
+# vehicles
+car
+sports car
+vintage car
+truck
+bus
+train
+tram
+bicycle
+motorcycle
+airplane
+helicopter
+boat
+sailboat
+cruise ship
+ferry
+tractor
+# food and drink
+pizza
+burger
+pasta
+sushi
+steak
+salad
+sandwich
+soup
+breakfast
+cake
+dessert
+ice cream
+chocolate
+cookies
+bread
+fruit
+vegetables
+barbecue
+seafood
+coffee
+tea
+wine
+beer
+cocktail
+a meal on a table
+cooking
+# events and activities
+concert
+festival
+fireworks
+parade
+christmas
+halloween
+easter
+picnic
+camping
+hiking
+cycling
+running
+swimming
+surfing
+skiing
+snowboarding
+skateboarding
+football
+soccer
+basketball
+tennis
+golf
+baseball
+yoga
+fishing
+climbing
+sailing
+diving
+horse riding
+road race
+sports match
+# objects
+smartphone
+laptop
+computer screen
+television
+camera
+headphones
+musical instrument
+guitar
+piano
+book
+newspaper
+toy
+lego
+clock
+watch
+jewelry
+bag
+shoes
+clothes
+bottle
+glass
+candle
+furniture
+plant
+vase
+tools
+machine
+robot
+drone
+# documents and screenshots
+document
+text on paper
+receipt
+whiteboard
+screenshot
+chart
+map
+diagram
+poster
+sign
+street sign
+license plate
+menu
+handwriting
+presentation slide
+painting
+drawing
+graffiti
+# style
+macro close-up
+black and white photo
+silhouette
+long exposure
+panorama
+night photography
+street photography
+abstract
+pattern
+reflection
+shadow
+bokeh
+minimalist
+vintage photo
+illustration
+meme

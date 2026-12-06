@@ -1,0 +1,13 @@
+/data/
+/bin/
+/gallery
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+*.pyc
+.pytest_cache/
+ai/venv/
+ai/models/
+node_modules/
+*.zip

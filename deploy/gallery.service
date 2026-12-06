@@ -1,0 +1,36 @@
+[Unit]
+Description=Gallery - photo & video library (Go API)
+After=network.target
+Wants=gallery-ai.service
+
+[Service]
+Type=simple
+User=gallery
+Group=gallery
+EnvironmentFile=/etc/gallery/gallery.env
+ExecStart=/opt/gallery/bin/gallery
+Restart=on-failure
+RestartSec=3
+# transcodes and thumbnails should never starve the web server
+Nice=5
+# files/dirs are created 0640/0750 (group gallery): nginx joins the group to serve files via X-Accel-Redirect
+UMask=0027
+LimitNOFILE=65536
+TimeoutStopSec=30
+
+# hardening: the service only needs to write to its data directory
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+RestrictNamespaces=true
+LockPersonality=true
+ReadWritePaths=/var/lib/gallery
+
+[Install]
+WantedBy=multi-user.target
